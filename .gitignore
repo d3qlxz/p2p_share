@@ -1,0 +1,7 @@
+tracker
+peer
+*.o
+*.log
+*.part
+*.part.map
+.vscode/
